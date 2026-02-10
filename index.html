@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Compañero Español</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Compañero Español</h1>
+      <p class="subtitle">Practice Spanish conversation with voice or text.</p>
+
+      <section class="controls" aria-label="conversation controls">
+        <button id="talkButton" type="button">🎙️ Start talking</button>
+        <button id="speakButton" type="button">🔊 Read last response</button>
+      </section>
+
+      <section class="chat" aria-live="polite">
+        <div class="message user" id="lastUser">Tú: (nada todavía)</div>
+        <div class="message bot" id="lastBot">Bot: ¡Hola! ¿Cómo estás hoy?</div>
+      </section>
+
+      <form id="textForm" class="text-form" autocomplete="off">
+        <label for="textInput">Or type in Spanish:</label>
+        <input id="textInput" name="textInput" type="text" placeholder="Escribe aquí..." required />
+        <button type="submit">Send</button>
+      </form>
+
+      <p id="status" class="status">Microphone idle.</p>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
